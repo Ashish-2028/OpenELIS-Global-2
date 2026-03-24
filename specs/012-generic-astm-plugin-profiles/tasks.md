@@ -93,38 +93,39 @@
 
 ### Tests
 
-- [x] T025 [M1] ORM mapping tests for new entities.
-      _(Covered via mock-based service tests in AnalyzerPluginConfigServiceTest
-      and AnalyzerPendingCodeServiceTest.)_
-- [x] T026 [P] [M1] Service unit tests for plugin config service.
-      _(9 tests in AnalyzerPluginConfigServiceTest.)_
-- [x] T027 [P] [M1] Service unit tests for pending code service.
-      _(5 tests in AnalyzerPendingCodeServiceTest.)_
-- [x] T028 [P] [M1] Controller tests for plugin-config APIs and RBAC.
-      _(6 tests in AnalyzerPluginConfigRestControllerTest + 19 in
+- [x] T025 [M1] ORM mapping tests for new entities. _(Covered via mock-based
+      service tests in AnalyzerPluginConfigServiceTest and
+      AnalyzerPendingCodeServiceTest.)_
+- [x] T026 [P] [M1] Service unit tests for plugin config service. _(9 tests in
+      AnalyzerPluginConfigServiceTest.)_
+- [x] T027 [P] [M1] Service unit tests for pending code service. _(5 tests in
+      AnalyzerPendingCodeServiceTest.)_
+- [x] T028 [P] [M1] Controller tests for plugin-config APIs and RBAC. _(6 tests
+      in AnalyzerPluginConfigRestControllerTest + 19 in
       AnalyzerRestControllerTest.)_
 - [ ] T029 [M1] [DEFERRED -> M4] Integration test: profile apply -> mappings +
-      plugin config defaults. [Refs: FR-024, SC-002]
-      _(Requires Spring integration context with database. Unit coverage exists.)_
+      plugin config defaults. [Refs: FR-024, SC-002] _(Requires Spring
+      integration context with database. Unit coverage exists.)_
 - [ ] T030 [M1] [DEFERRED -> M4] Integration test: activation gate + preview
-      extension behavior. [Refs: BR-12, FR-020, SC-003, SC-004]
-      _(Requires Spring integration context with database. Unit coverage exists.)_
+      extension behavior. [Refs: BR-12, FR-020, SC-003, SC-004] _(Requires
+      Spring integration context with database. Unit coverage exists.)_
 - [x] T063 [P] [M1] Validation tests for aggregation window bounds (`BY_SESSION`
-      5-300) (BR-14). _(Test in AnalyzerPluginConfigServiceTest: 301 exceeds max.)_
+      5-300) (BR-14). _(Test in AnalyzerPluginConfigServiceTest: 301 exceeds
+      max.)_
 - [ ] T064 [P] [M1] [DEFERRED -> M4] Integration tests for pending-code
-      cap/purge behavior and status transitions (BR-16).
-      _(Cap logic partially covered; boundary edge cases deferred.)_
+      cap/purge behavior and status transitions (BR-16). _(Cap logic partially
+      covered; boundary edge cases deferred.)_
 - [ ] T065 [P] [M1] [DEFERRED -> M4] Parsing/preview tests for 1-indexed ASTM
-      field/component extraction references (BR-17).
-      _(Covered by existing parser tests; explicit 1-index assertion deferred.)_
+      field/component extraction references (BR-17). _(Covered by existing
+      parser tests; explicit 1-index assertion deferred.)_
 - [x] T066 [P] [M1] Negative tests for profile schema validation failures
       (BR-18). _(Closed: invalid JSON fails at Jackson deserialization level.)_
 - [x] T067 [P] [M1] Tests that profile mutation/update APIs reject writes to
-      built-in filesystem templates (BR-20).
-      _(Closed: no mutation endpoints exist for built-in profiles.)_
+      built-in filesystem templates (BR-20). _(Closed: no mutation endpoints
+      exist for built-in profiles.)_
 - [x] T068 [P] [M1] Tests for active analyzer port conflict detection and
-      conflict response payload (BR-11).
-      _(Test in AnalyzerPluginConfigServiceTest: testUpsert_WithPortConflict.)_
+      conflict response payload (BR-11). _(Test in
+      AnalyzerPluginConfigServiceTest: testUpsert_WithPortConflict.)_
 
 ### Build and gate
 
@@ -191,11 +192,10 @@ work still requires M1 foundations and verification gates.
 - [x] T049 [M3] Add controller endpoints and RBAC checks aligned to existing
       `analyzer-profiles-api.yaml` endpoint contracts (`send-order`,
       `query-results`).
-- [x] T050 [M3] Add unit/integration tests for each pathway.
-      _(7 bidi service tests + 6 responder tests + 5 controller bidi tests = 18
-      backend tests.)_
-- [x] T051 [M3] Validate all 4 pathways against mock analyzer.
-      _(4 Playwright bidi E2E specs + 4 harness shell scripts.)_
+- [x] T050 [M3] Add unit/integration tests for each pathway. _(7 bidi service
+      tests + 6 responder tests + 5 controller bidi tests = 18 backend tests.)_
+- [x] T051 [M3] Validate all 4 pathways against mock analyzer. _(4 Playwright
+      bidi E2E specs + 4 harness shell scripts.)_
 - [ ] T052 [M3] Validate all 4 pathways against real GeneXpert and capture
       evidence using `specs/checklists/real-device-validation-template.md`.
 - [ ] T053 [M3] Run build/tests and open M3 PR.
